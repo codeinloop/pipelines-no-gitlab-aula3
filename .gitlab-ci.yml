@@ -8,6 +8,7 @@ gerador_artefatos:
     - echo "Code in Loop" > log_app.txt
     - exit 1
   artifacts:
+    when: always
     paths:
       - log_app.txt
 
