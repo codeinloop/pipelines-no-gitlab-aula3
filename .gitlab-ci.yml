@@ -6,6 +6,6 @@ gerador_artefatos:
   stage: etapaa
   script:
     - echo "Code in Loop" > log_app.txt
-  artefacts:
+  artifacts:
     paths:
       - log_app.txt
