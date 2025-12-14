@@ -9,3 +9,8 @@ gerador_artefatos:
   artifacts:
     paths:
       - log_app.txt
+
+recebe_arquivo:
+  stage: etapab
+  script:
+    - cat log_app.txt
