@@ -9,15 +9,16 @@ gerador_artefatos:
     - echo "Code in Loop" > output/txt-batata/log_app.txt
     - echo "Code in Loop" > output/bin-batata/log_app.bin
   artifacts:
+    name: "log_teste"
     when: always
     expire_in: 1 hour
-    access: none
+    access: all
     exclude:
       - output/bin-*/*
     paths:
       - output/txt-*/*
 
 recebe_arquivo:
-  stage: etapab
+  stage: etapaa
   script:
     - cat output/txt-batata/log_app.txt
