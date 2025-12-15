@@ -5,7 +5,8 @@ stages:
 gerador_artefatos:
   stage: etapaa
   script:
-    - mkdir output/{txt,bin}-batata
+    - mkdir output/bin-batata
+    - mkdir output/txt-batata
     - echo "Code in Loop" > output/txt-batata/log_app.txt
     - echo "Code in Loop" > output/bin-batata/log_app.bin
   artifacts:
