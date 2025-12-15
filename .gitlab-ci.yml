@@ -20,5 +20,7 @@ gerador_artefatos:
 
 recebe_arquivo:
   stage: etapaa
+  needs:
+    - gerador_artefatos
   script:
     - cat output/txt-batata/log_app.txt
