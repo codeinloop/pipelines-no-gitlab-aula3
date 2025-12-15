@@ -6,11 +6,13 @@ gerador_artefatos:
   stage: etapaa
   script:
     - echo "Code in Loop" > log_app.txt
-    - exit 1
+    - echo "OUtro codeinloop" > log.bin
   artifacts:
     when: always
+    exclude:
+      - "*.bin"
     paths:
-      - log_app.txt
+      - "*.txt"
 
 recebe_arquivo:
   stage: etapab
