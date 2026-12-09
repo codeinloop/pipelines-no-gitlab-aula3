@@ -1,6 +1,6 @@
 # Aula 3 - Artefatos
 
-Código da aula 3 do curso [Pipelines no GitLab: Do Zero ao Deploy](https://gitlab.com/codeinloop/pipelines-no-gitlab-do-zero-ao-deploy).
+Código da aula 3 do curso [Pipelines no GitLab: Do Zero ao Deploy](https://gitlab.com/codeinloop/cursos/pipelines-no-gitlab).
 
 Vídeo: [GitLab #03 — Artefatos: salvando e compartilhando arquivos entre jobs](https://www.youtube.com/watch?v=II8suPF8GGQ&list=PLK0fVySRgvBnhMsFpWc74QJEMK4wNJ0U-)
 
